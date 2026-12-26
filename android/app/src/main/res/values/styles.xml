@@ -1,0 +1,16 @@
+<resources>
+
+    <!-- Base application theme -->
+    <style name="LaunchTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Customize your launch theme -->
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+
+    <style name="NormalTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Customize your main theme -->
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+    </style>
+
+</resources>
